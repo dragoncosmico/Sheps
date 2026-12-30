@@ -17,7 +17,7 @@ From pure sines to lush organs, formants, FM and digital textures, Sheps turns s
 - Shepard-style timbral motion: up or down
 - Resonant low-pass filter (Cutoff and Resonance)
 - Warm saturation
-- Frameless, resizable can-shaped interface that stays out of the way of your computer MIDI keyboard
+- Frameless, resizable can-shaped interface
 
 ## Installation (Windows 64-bit, VST3)
 
