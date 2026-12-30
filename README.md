@@ -2,6 +2,10 @@
 
 **Fresh organ sounds**
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Sheps VST" width="300">
+</p>
+
 Sheps is a free polyphonic synthesizer by Fraktal Music with **46 waveforms** and an endless Shepard-style motion that rises or falls while every note stays in tune.
 
 From pure sines to lush organs, formants, FM and digital textures, Sheps turns simple chords into sounds that never seem to stop moving.
